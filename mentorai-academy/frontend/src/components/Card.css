@@ -1,0 +1,22 @@
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-highlight {
+  border-color: var(--color-blue-border);
+  background-color: var(--color-blue-soft);
+}
+
+.card-title {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 18px;
+  }
+}
